@@ -1,0 +1,1 @@
+"""Pluggable campus business modules."""

@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend / Electron
+node_modules/
+frontend/dist/
+desktop/dist/
+desktop/release/
+*.local
+.pnpm-store/
+
+# Secrets & local runtime data
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+data/
+logs/
+cookies*.json
+results.json
+config.toml
+config.yaml
+debug_dumps/
+
+# Sidecar binaries (placed locally, never committed)
+backend/bin/*.exe
+backend/bin/SHIEP-Pipeline
+!backend/bin/README.md
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
