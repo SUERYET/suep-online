@@ -1,5 +1,7 @@
 # SUEP Online
 
+English | [简体中文](README.zh-CN.md)
+
 A personal all-in-one campus web platform for students of **Shanghai University of Electric Power (SUEP / SHIEP)**.
 
 Built with a **local-first**, modular architecture (FastAPI backend + React WebUI), SUEP Online is wrapped in an **Electron desktop shell** featuring a built-in VPN-isolated campus browser.
